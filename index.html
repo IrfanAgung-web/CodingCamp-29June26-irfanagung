@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <div class="card greeting-card">
+            <h1 id="time-display">00:00:00</h1>
+            <p id="date-display">Loading date...</p>
+            <h2 id="greeting-text">Good Morning</h2>
+        </div>
+
+        <div class="main-grid">
+            <div class="card focus-card">
+                <h3>Focus Timer</h3>
+                <div id="timer-display" class="large-display">25:00</div>
+                <div class="timer-controls">
+                    <button id="start-btn" class="btn btn-primary">Start</button>
+                    <button id="stop-btn" class="btn btn-secondary">Stop</button>
+                    <button id="reset-btn" class="btn btn-secondary">Reset</button>
+                </div>
+            </div>
+
+            <div class="card tasks-card">
+                <h3>Tasks</h3>
+                <div class="input-group">
+                    <input type="text" id="task-input" placeholder="Add a new task...">
+                    <button id="add-task-btn" class="btn btn-primary">Add</button>
+                </div>
+                <ul id="task-list" class="list-container">
+                    </ul>
+            </div>
+        </div>
+
+        <div class="card links-card">
+            <h3>Quick Links</h3>
+            <div class="input-group-inline">
+                <input type="text" id="link-name" placeholder="Link name">
+                <input type="text" id="link-url" placeholder="URL (e.g., https://google.com)">
+                <button id="add-link-btn" class="btn btn-primary">Add Link</button>
+            </div>
+            <div id="links-container" class="links-grid">
+                </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

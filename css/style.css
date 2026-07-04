@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #7068ce 0%, #4f46b2 100%);
+    min-height: 100vh;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+.dashboard-container {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Greeting Section */
+.greeting-card {
+    text-align: center;
+    padding: 2rem;
+}
+
+.greeting-card h1 {
+    font-size: 3rem;
+    color: #4f46b2;
+    font-weight: 500;
+}
+
+.greeting-card p {
+    color: #666;
+    margin: 0.5rem 0;
+}
+
+.greeting-card h2 {
+    font-size: 1.8rem;
+    margin-top: 0.5rem;
+}
+
+/* Main Grid Layout */
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .main-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Focus Timer & Displays */
+h3 {
+    margin-bottom: 1rem;
+    color: #222;
+}
+
+.large-display {
+    font-size: 4rem;
+    text-align: center;
+    color: #7068ce;
+    margin: 1.5rem 0;
+    font-weight: bold;
+}
+
+.timer-controls {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+/* Form Inputs & Buttons */
+.input-group {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+.input-group-inline {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.input-group-inline input {
+    flex: 1;
+    min-width: 150px;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.btn-primary {
+    background-color: #6157e2;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #4f46b2;
+}
+
+.btn-secondary {
+    background-color: #e2e8f0;
+    color: #333;
+}
+
+.btn-secondary:hover {
+    background-color: #cbd5e1;
+}
+
+.btn-danger {
+    background-color: #ef4444;
+    color: white;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.85rem;
+}
+
+.btn-danger:hover {
+    background-color: #dc2626;
+}
+
+/* Lists and Items */
+.list-container {
+    list-style: none;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.task-left {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.completed-task {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+/* Quick Links Items */
+.links-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.link-btn-wrapper {
+    display: inline-flex;
+    align-items: center;
+    background-color: #6157e2;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.link-anchor {
+    color: white;
+    text-decoration: none;
+    padding: 0.6rem 1rem;
+    font-weight: 500;
+}
+
+.link-delete-btn {
+    background: rgba(0, 0, 0, 0.15);
+    border: none;
+    color: white;
+    padding: 0.6rem 0.5rem;
+    cursor: pointer;
+    font-size: 0.75rem;
+}
+
+.link-delete-btn:hover {
+    background: rgba(255, 0, 0, 0.6);
+}
